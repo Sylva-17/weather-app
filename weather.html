@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yourWeather</title>
+    <link rel="stylesheet" href="weather.css">
+    <script src="weather.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <main class="main-container">
+        <input class="city-input" placeholder="search city"  >
+        <button class="search-button">
+            <i class="fa-solid fa-magnifying-glass" style="color: white;"></i>
+        </button>
+
+    <section class="weather-info">
+        <div class="location-date-container">
+            <div class="location">
+                <i class="fa-solid fa-location-dot" style="color: white;"></i>
+                <h4 class="country-txt">New York City</h4>
+            </div>
+            <h5 class="current-date-txt">Wed, 30 July</h5>
+        </div>
+
+        
+        <div class="weather-summary-countainer">
+           <img src="./weather/clouds.svg"  class="weather-summary-img">
+           <div class="weather-summary-info">
+                <h1 class="temp-text">29°</h1>
+                <h3 class="description">Clouds</h3>
+           </div>
+        </div>
+
+        <div class="parameters">
+            <div class="humidity-container">
+                <i class="fa-solid fa-droplet" style="color: rgb(255, 255, 255);"></i>
+                <div class="condition-info">
+                    <h5 class="regular-txt-humidity">Humidity</h5>
+                    <h5 class="humidity-value-txt">55%</h5>
+                </div>
+            </div>
+            <div class="wind-container">
+                    <i class="fa-solid fa-wind" style="color: rgb(255, 255, 255);"></i>            
+                    <div class="condition-info">
+                        <h5 class="regular-txt-wind">Wind Speed</h5>
+                        <h5 class="wind-value-txt">2 M/s</h5>
+                    </div>
+            </div>
+        </div>
+        <div class="forecast-items-container">
+            <div class="forecast-item">
+                <h5 class="forecat-item-date">30 Jul</h5>
+                <img src="./weather/thunderstorm.svg" class="forecat-item-img">
+                <h5 class="forecat-item-temp">29°</h5>
+            </div>
+            <div class="forecast-item">
+                <h5 class="forecat-item-date">30 Jul</h5>
+                <img src="./weather/thunderstorm.svg" class="forecat-item-img">
+                <h5 class="forecat-item-temp">29°</h5>
+            </div>
+            <div class="forecast-item">
+                <h5 class="forecat-item-date">30 Jul</h5>
+                <img src="./weather/thunderstorm.svg" class="forecat-item-img">
+                <h5 class="forecat-item-temp">29°</h5>
+            </div>
+            <div class="forecast-item">
+                <h5 class="forecat-item-date">30 Jul</h5>
+                <img src="./weather/thunderstorm.svg" class="forecat-item-img">
+                <h5 class="forecat-item-temp">29°</h5>
+            </div>
+            <div class="forecast-item">
+                <h5 class="forecat-item-date">30 Jul</h5>
+                <img src="./weather/thunderstorm.svg" class="forecat-item-img">
+                <h5 class="forecat-item-temp">29°</h5>
+            </div>
+            <div class="forecast-item">
+                <h5 class="forecat-item-date">30 Jul</h5>
+                <img src="./weather/thunderstorm.svg" class="forecat-item-img">
+                <h5 class="forecat-item-temp">29°</h5>
+            </div>
+            <div class="forecast-item">
+                <h5 class="forecat-item-date">30 Jul</h5>
+                <img src="./weather/thunderstorm.svg" class="forecat-item-img">
+                <h5 class="forecat-item-temp">29°</h5>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    
+</body>
+</html>
