@@ -10,6 +10,13 @@ body{
     justify-content: center;
     align-items: center;
     color:white;
+
+font-family: "Geist Pixel", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+    
+
 }
 img{
     width: 40px;
@@ -42,6 +49,7 @@ img{
     overflow: hidden;
     outline: none;
     transition: 0.7s;
+    color: white;
 }
 .city-input::placeholder{
     color: white;
@@ -52,6 +60,7 @@ img{
     transform: scale(5px);
 }
 .search-button{
+    
     position: absolute;
     background-color: transparent;
     border: none;
@@ -59,6 +68,7 @@ img{
     right: 25px;
     transition: 0.7s;
     border-radius: 29px;
+    
 }
 .search-button:hover{
     background-color: rgba(255, 255, 255, 0.15);
@@ -196,7 +206,20 @@ img{
 }
 
 
-.horizon{
+.search-city-img {
+    width: 60%;
+    height: 100%;
+
+    
+}
+
+.not-found-img{
+    width: 100%;
+    height: 100%;
+}
+.section-message, .section-not-found{
     display: flex;
+    flex-direction: column;
     align-items: center;
+    text-align: center;
 }

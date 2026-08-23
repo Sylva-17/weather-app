@@ -7,6 +7,9 @@
     <link rel="stylesheet" href="weather.css">
     <script src="weather.js" defer></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Basic&family=Birthstone&family=Caprasimo&family=Delicious+Handrawn&family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&family=Geist+Pixel&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Mea+Culpa&family=Meie+Script&family=Monsieur+La+Doulaise&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+NZ+Basic:wght@100..400&family=Quicksand&family=Sevillana&family=Slabo+27px&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 </head>
 <body>
     <main class="main-container">
@@ -15,7 +18,7 @@
             <i class="fa-solid fa-magnifying-glass" style="color: white;"></i>
         </button>
 
-    <section class="weather-info">
+    <section class="weather-info"  style="display: none;">
         <div class="location-date-container">
             <div class="location">
                 <i class="fa-solid fa-location-dot" style="color: white;"></i>
@@ -87,7 +90,22 @@
             </div>
         </div>
     </section>
+    <section class="section-message" >
+        <img class="search-city-img" src="message/search-city.png" >
+        <div>
+            <h2 class="sec-msg-txt">Search City</h2>
+            <h5 class="sec-msg-txt">Find out the weather conditions of the city</h4>
+        </div>
+    </section>
+    <section class="section-not-found" style="display: none;">
+        <img class="not-found-img" src="message/not-found.png">
+        <div>
+            <h2 class="sec-msg-txt">Search City</h2>
+            <h5 class="sec-msg-txt">Find out the weather conditions of the city</h4>
+        </div>
+    </section>
     </main>
+  
 
     
 </body>
